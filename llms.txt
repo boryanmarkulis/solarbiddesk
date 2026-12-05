@@ -1,5 +1,5 @@
 # SolarBidDesk
-> Free public directory of US published tenders (California, Massachusetts, New Jersey, New York, North Carolina) for solar PV, battery storage and EV chargers, with installer/EPC fit scores and official source links. Free weekly digest; Pro adds reasons, CSV and daily delta. Contact: info@solarbiddesk.com
+> Free public directory of US published tenders (California, Massachusetts, New York, North Carolina) for solar PV, battery storage and EV chargers, with installer/EPC fit scores and official source links. Free weekly digest; Pro adds reasons, CSV and daily delta. Contact: info@solarbiddesk.com
 
 ## Key pages
 - [Tender directory](https://solarbiddesk.com/us/tenders/)
@@ -42,4 +42,4 @@
 - Primary CTA is the free weekly digest; Pro is optional.
 - Directory listings are free and cite the issuing agency notice.
 - Sister product: PowerDealDesk (Australian NEM battery project directory).
-- Last updated 2026-12-03.
+- Last updated 2026-12-05.
