@@ -74,6 +74,8 @@ p{margin:0 0 14px}
 }
 .signup input[type=email]:focus{outline:3px solid rgba(29,79,145,.28);border-color:var(--accent)}
 .hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.signup-status{margin:8px 0 0;max-width:560px;flex-basis:100%}
+.signup-status[data-state="error"]{color:#8b1e1e}
 .hero form,.closeband form{position:relative}
 .fit{list-style:none;margin:0 0 16px;padding:0;max-width:68ch}
 .fit li{position:relative;padding:9px 0 9px 18px;border-bottom:1px solid var(--line)}
