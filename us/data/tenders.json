@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "count": 10,
   "tenders": [
     {
@@ -30,7 +30,7 @@
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-01T06:55:00+08:00",
       "evidence_expires": "2026-12-07T22:55:00+00:00",
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "ca-solar-panel-replacement-re-bid-148324",
@@ -60,7 +60,7 @@
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-01T06:55:00+08:00",
       "evidence_expires": "2026-12-07T22:55:00+00:00",
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "ny-albany-gsd-landfill-solar-pv-project-epc-services-2139568",
@@ -90,7 +90,7 @@
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "ny-design-services-for-rehabilitation-of-electrical-distributio-2141067",
@@ -120,7 +120,7 @@
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "ca-affordable-housing-electrification-program-ahep-solar-projec-148767",
@@ -150,7 +150,7 @@
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-02T10:55:00+08:00",
       "evidence_expires": "2026-12-09T02:55:00+00:00",
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "ca-hd-s3203-harbor-fleet-zero-emissions-infrastructure-146674",
@@ -180,7 +180,7 @@
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-02T10:55:00+08:00",
       "evidence_expires": "2026-12-09T02:55:00+00:00",
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "nc-solar-and-battery-feasibility-study-3aad598c95d8f111a05a001dd80072e8",
@@ -210,7 +210,7 @@
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "nc-request-for-qualifications-for-engineering-services-for-a-dc-cd822fb6bbe2f11184ea001dd80d92a5",
@@ -240,7 +240,7 @@
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "ny-land-lease-development-opportunities-for-energy-storage-2136537",
@@ -270,7 +270,7 @@
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     },
     {
       "slug": "",
@@ -300,7 +300,7 @@
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-05"
+      "last_updated": "2026-12-06"
     }
   ]
 }
