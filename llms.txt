@@ -1,5 +1,5 @@
 # SolarBidDesk
-> Free public directory of US published tenders (California, Massachusetts, New York, North Carolina) for solar PV, battery storage and EV chargers, with installer/EPC fit scores and official source links. Free weekly digest; Pro adds reasons, CSV and daily delta. Contact: info@solarbiddesk.com
+> Free public directory of US published tenders (California, Illinois, Massachusetts, New York, North Carolina) for solar PV, battery storage and EV chargers, with installer/EPC fit scores and official source links. Free weekly digest; Pro adds reasons, CSV and daily delta. Contact: info@solarbiddesk.com
 
 ## Key pages
 - [Tender directory](https://solarbiddesk.com/us/tenders/)
@@ -15,7 +15,7 @@
 - Hub: [NYSERDA & NYPA RFPs: open solar and storage solicitations](https://solarbiddesk.com/us/ny/nyserda-nypa-rfps/)
 - Hub: [California EV charging RFPs: open public bids](https://solarbiddesk.com/us/ca/ev-charging-rfps/)
 - Hub: [Solar carport and parking canopy RFPs for public agencies: open bids and how to bid](https://solarbiddesk.com/us/solar-carport-rfps/)
-- Guide: [Battery energy storage procurement and supplier prequalification for public agencies](https://solarbiddesk.com/guides/battery-storage-procurement-prequalification/)
+- Guide: [BESS supplier prequalification and battery energy storage procurement](https://solarbiddesk.com/guides/battery-storage-procurement-prequalification/)
 - Guide: [Solar RFP template: what public agencies ask for](https://solarbiddesk.com/guides/solar-rfp-template/) (outline download: https://solarbiddesk.com/guides/solar-rfp-template/solar-rfp-outline.md)
 - Guide: [California school district solar RFPs, PPAs and Gov Code 4217](https://solarbiddesk.com/guides/california-school-solar-rfp/)
 - Guide: [Solar PPA RFPs: how public agencies buy solar](https://solarbiddesk.com/guides/solar-ppa-rfp/)
@@ -42,4 +42,4 @@
 - Primary CTA is the free weekly digest; Pro is optional.
 - Directory listings are free and cite the issuing agency notice.
 - Sister product: PowerDealDesk (Australian NEM battery project directory).
-- Last updated 2026-12-06.
+- Last updated 2026-12-11.
