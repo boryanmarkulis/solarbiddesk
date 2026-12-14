@@ -1,5 +1,5 @@
 # SolarBidDesk
-> Free public directory of US published tenders (California, Illinois, Massachusetts, New York, North Carolina) for solar PV, battery storage and EV chargers, with installer/EPC fit scores and official source links. Free weekly digest; Pro adds reasons, CSV and daily delta. Contact: info@solarbiddesk.com
+> Free public directory of US published tenders (California, Illinois, Massachusetts, New York) for solar PV, battery storage and EV chargers, with installer/EPC fit scores and official source links. Free weekly digest; Pro adds reasons, CSV and daily delta. Contact: info@solarbiddesk.com
 
 ## Key pages
 - [Tender directory](https://solarbiddesk.com/us/tenders/)
@@ -20,6 +20,7 @@
 - Guide: [California school district solar RFPs, PPAs and Gov Code 4217](https://solarbiddesk.com/guides/california-school-solar-rfp/)
 - Guide: [Solar PPA RFPs: how public agencies buy solar](https://solarbiddesk.com/guides/solar-ppa-rfp/)
 - Tender pages: https://solarbiddesk.com/us/tenders/<slug>/
+- Buying agencies: [Public buyers of solar, storage and EV charging](https://solarbiddesk.com/us/agencies/)
 - Agency pages: https://solarbiddesk.com/us/agencies/<slug>/ (open bids and recent bid history per public buyer)
 - [Home, free digest and Pro](https://solarbiddesk.com/)
 
@@ -42,4 +43,4 @@
 - Primary CTA is the free weekly digest; Pro is optional.
 - Directory listings are free and cite the issuing agency notice.
 - Sister product: PowerDealDesk (Australian NEM battery project directory).
-- Last updated 2026-12-11.
+- Last updated 2026-12-14.
