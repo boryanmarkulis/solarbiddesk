@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "count": 12,
   "tenders": [
     {
@@ -24,13 +24,13 @@
       "solicitation_id": "148708",
       "bid_number": "RFP / BS 1554",
       "url": "https://solarbiddesk.com/us/tenders/ca-bwp-ecocampus-building-solar-pv-design-build-148708/",
-      "link_verified_at": "2026-12-16T00:21:34+00:00",
-      "verified_fields_at": "2026-12-16T00:21:34+00:00",
+      "link_verified_at": "2026-12-17T00:03:22+00:00",
+      "verified_fields_at": "2026-12-17T00:03:22+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-14T10:55:00+08:00",
       "evidence_expires": "2026-12-21T02:55:00+00:00",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ca-turnkey-fleet-electric-vehicle-charging-as-a-service-caas-in-148908",
@@ -54,13 +54,13 @@
       "solicitation_id": "148908",
       "bid_number": "10090590-27-O",
       "url": "https://solarbiddesk.com/us/tenders/ca-turnkey-fleet-electric-vehicle-charging-as-a-service-caas-in-148908/",
-      "link_verified_at": "2026-12-16T00:21:37+00:00",
-      "verified_fields_at": "2026-12-16T00:21:37+00:00",
+      "link_verified_at": "2026-12-17T00:03:25+00:00",
+      "verified_fields_at": "2026-12-17T00:03:25+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-14T10:55:00+08:00",
       "evidence_expires": "2026-12-21T02:55:00+00:00",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ca-affordable-housing-electrification-program-ahep-solar-projec-148767",
@@ -84,13 +84,13 @@
       "solicitation_id": "148767",
       "bid_number": "2026-019",
       "url": "https://solarbiddesk.com/us/tenders/ca-affordable-housing-electrification-program-ahep-solar-projec-148767/",
-      "link_verified_at": "2026-12-16T00:21:36+00:00",
-      "verified_fields_at": "2026-12-16T00:21:36+00:00",
+      "link_verified_at": "2026-12-17T00:03:23+00:00",
+      "verified_fields_at": "2026-12-17T00:03:23+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-14T10:55:00+08:00",
       "evidence_expires": "2026-12-21T02:55:00+00:00",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ny-design-services-for-rehabilitation-of-electrical-distributio-2141067",
@@ -114,13 +114,13 @@
       "solicitation_id": "2141067",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ny-design-services-for-rehabilitation-of-electrical-distributio-2141067/",
-      "link_verified_at": "2026-12-16T00:21:25+00:00",
-      "verified_fields_at": "2026-12-16T00:21:25+00:00",
+      "link_verified_at": "2026-12-17T00:03:13+00:00",
+      "verified_fields_at": "2026-12-17T00:03:13+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ca-hd-s3203-harbor-fleet-zero-emissions-infrastructure-146674",
@@ -144,13 +144,13 @@
       "solicitation_id": "146674",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ca-hd-s3203-harbor-fleet-zero-emissions-infrastructure-146674/",
-      "link_verified_at": "2026-12-16T00:21:31+00:00",
-      "verified_fields_at": "2026-12-16T00:21:31+00:00",
+      "link_verified_at": "2026-12-17T00:03:19+00:00",
+      "verified_fields_at": "2026-12-17T00:03:19+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-14T10:55:00+08:00",
       "evidence_expires": "2026-12-21T02:55:00+00:00",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ny-install-fleet-ev-charging-system-2141517",
@@ -174,13 +174,13 @@
       "solicitation_id": "2141517",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ny-install-fleet-ev-charging-system-2141517/",
-      "link_verified_at": "2026-12-16T00:21:27+00:00",
-      "verified_fields_at": "2026-12-16T00:21:27+00:00",
+      "link_verified_at": "2026-12-17T00:03:16+00:00",
+      "verified_fields_at": "2026-12-17T00:03:16+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ca-as-needed-off-grid-ev-charging-148994",
@@ -204,13 +204,13 @@
       "solicitation_id": "148994",
       "bid_number": "10090599-27-O",
       "url": "https://solarbiddesk.com/us/tenders/ca-as-needed-off-grid-ev-charging-148994/",
-      "link_verified_at": "2026-12-16T00:21:39+00:00",
-      "verified_fields_at": "2026-12-16T00:21:39+00:00",
+      "link_verified_at": "2026-12-17T00:03:27+00:00",
+      "verified_fields_at": "2026-12-17T00:03:27+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-14T10:55:00+08:00",
       "evidence_expires": "2026-12-21T02:55:00+00:00",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ca-as-needed-mobile-ev-charging-solutions-149071",
@@ -234,13 +234,13 @@
       "solicitation_id": "149071",
       "bid_number": "10090598-27-O",
       "url": "https://solarbiddesk.com/us/tenders/ca-as-needed-mobile-ev-charging-solutions-149071/",
-      "link_verified_at": "2026-12-16T00:21:41+00:00",
-      "verified_fields_at": "2026-12-16T00:21:41+00:00",
+      "link_verified_at": "2026-12-17T00:05:01+00:00",
+      "verified_fields_at": "2026-12-17T00:05:01+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-14T10:55:00+08:00",
       "evidence_expires": "2026-12-21T02:55:00+00:00",
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ny-albany-gsd-landfill-solar-pv-project-epc-services-2139568",
@@ -264,13 +264,13 @@
       "solicitation_id": "2139568",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ny-albany-gsd-landfill-solar-pv-project-epc-services-2139568/",
-      "link_verified_at": "2026-12-16T00:21:05+00:00",
-      "verified_fields_at": "2026-12-16T00:21:05+00:00",
+      "link_verified_at": "2026-12-17T00:02:55+00:00",
+      "verified_fields_at": "2026-12-17T00:02:55+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "ny-land-lease-development-opportunities-for-energy-storage-2136537",
@@ -294,13 +294,13 @@
       "solicitation_id": "2136537",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ny-land-lease-development-opportunities-for-energy-storage-2136537/",
-      "link_verified_at": "2026-12-16T00:07:14+00:00",
-      "verified_fields_at": "2026-12-16T00:07:14+00:00",
+      "link_verified_at": "2026-12-17T00:02:45+00:00",
+      "verified_fields_at": "2026-12-17T00:02:45+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "",
@@ -324,13 +324,13 @@
       "solicitation_id": "BD-27-1693-192MP-192MP-135489",
       "bid_number": null,
       "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1693-192MP-192MP-135489&external=true&parentUrl=close",
-      "link_verified_at": "2026-12-16T00:01:14+00:00",
-      "verified_fields_at": "2026-12-16T00:01:14+00:00",
+      "link_verified_at": "2026-12-16T23:56:32+00:00",
+      "verified_fields_at": "2026-12-16T23:56:32+00:00",
       "due_time_conflict": "official fields disagree on the time: 2:00 PM vs 12:00 PM",
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     {
       "slug": "",
@@ -354,13 +354,13 @@
       "solicitation_id": "27-510CPOGS-CPOGS-B-55110",
       "bid_number": null,
       "url": "https://www.bidbuy.illinois.gov/bso/external/bidDetail.sda?docId=27-510CPOGS-CPOGS-B-55110&external=true&parentUrl=close",
-      "link_verified_at": "2026-12-16T00:01:10+00:00",
-      "verified_fields_at": "2026-12-16T00:01:10+00:00",
+      "link_verified_at": "2026-12-16T23:56:28+00:00",
+      "verified_fields_at": "2026-12-16T23:56:28+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     }
   ]
 }
