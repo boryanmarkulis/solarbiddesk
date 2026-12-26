@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "count": 11,
   "tenders": [
     {
@@ -24,13 +24,43 @@
       "solicitation_id": "148908",
       "bid_number": "10090590-27-O",
       "url": "https://solarbiddesk.com/us/tenders/ca-turnkey-fleet-electric-vehicle-charging-as-a-service-caas-in-148908/",
-      "link_verified_at": "2026-12-25T10:25:29+00:00",
-      "verified_fields_at": "2026-12-25T10:25:29+00:00",
+      "link_verified_at": "2026-12-26T10:29:17+00:00",
+      "verified_fields_at": "2026-12-26T10:29:17+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-21T10:56:58+08:00",
       "evidence_expires": "2026-12-28T02:56:58+00:00",
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
+    },
+    {
+      "slug": "ca-bwp-ecocampus-building-solar-pv-design-build-148708",
+      "title": "BWP ECOCAMPUS BUILDING SOLAR PV DESIGN/BUILD",
+      "buyer": "City of Burbank",
+      "buyer_type": "muni",
+      "state": "CA",
+      "tech_tags": [
+        "solar"
+      ],
+      "due_date": "2027-01-11",
+      "due_time": "2:00 PM",
+      "due_note": null,
+      "due_at": "2027-01-11T14:00:00-08:00",
+      "due": "Jan 11, 2027, 2:00 PM PT",
+      "posted_at": "2026-11-25",
+      "status": "Bidding",
+      "score": 82,
+      "source": "planetbids",
+      "source_url": "https://vendors.planetbids.com/portal/14210/bo/bo-detail/148708",
+      "solicitation_id": "148708",
+      "bid_number": "RFP / BS 1554",
+      "url": "https://solarbiddesk.com/us/tenders/ca-bwp-ecocampus-building-solar-pv-design-build-148708/",
+      "link_verified_at": "2026-12-26T10:29:14+00:00",
+      "verified_fields_at": "2026-12-26T10:29:14+00:00",
+      "due_time_conflict": null,
+      "verify_method": "browser_capture",
+      "evidence_captured_at": "2026-12-25T18:18:00+08:00",
+      "evidence_expires": "2027-01-01T10:18:00+00:00",
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "ca-affordable-housing-electrification-program-ahep-solar-projec-148767",
@@ -54,13 +84,13 @@
       "solicitation_id": "148767",
       "bid_number": "2026-019",
       "url": "https://solarbiddesk.com/us/tenders/ca-affordable-housing-electrification-program-ahep-solar-projec-148767/",
-      "link_verified_at": "2026-12-25T10:25:28+00:00",
-      "verified_fields_at": "2026-12-25T10:25:28+00:00",
+      "link_verified_at": "2026-12-26T10:29:15+00:00",
+      "verified_fields_at": "2026-12-26T10:29:15+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-21T10:56:58+08:00",
       "evidence_expires": "2026-12-28T02:56:58+00:00",
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "ca-as-needed-off-grid-ev-charging-148994",
@@ -84,13 +114,13 @@
       "solicitation_id": "148994",
       "bid_number": "10090599-27-O",
       "url": "https://solarbiddesk.com/us/tenders/ca-as-needed-off-grid-ev-charging-148994/",
-      "link_verified_at": "2026-12-25T10:25:40+00:00",
-      "verified_fields_at": "2026-12-25T10:25:40+00:00",
+      "link_verified_at": "2026-12-26T10:29:18+00:00",
+      "verified_fields_at": "2026-12-26T10:29:18+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-21T10:56:58+08:00",
       "evidence_expires": "2026-12-28T02:56:58+00:00",
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "ca-as-needed-mobile-ev-charging-solutions-149071",
@@ -114,13 +144,13 @@
       "solicitation_id": "149071",
       "bid_number": "10090598-27-O",
       "url": "https://solarbiddesk.com/us/tenders/ca-as-needed-mobile-ev-charging-solutions-149071/",
-      "link_verified_at": "2026-12-25T10:25:42+00:00",
-      "verified_fields_at": "2026-12-25T10:25:42+00:00",
+      "link_verified_at": "2026-12-26T10:29:20+00:00",
+      "verified_fields_at": "2026-12-26T10:29:20+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-21T10:57:55+08:00",
       "evidence_expires": "2026-12-28T02:57:55+00:00",
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "ca-hd-s3203-harbor-fleet-zero-emissions-infrastructure-146674",
@@ -144,13 +174,13 @@
       "solicitation_id": "146674",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ca-hd-s3203-harbor-fleet-zero-emissions-infrastructure-146674/",
-      "link_verified_at": "2026-12-25T10:25:23+00:00",
-      "verified_fields_at": "2026-12-25T10:25:23+00:00",
+      "link_verified_at": "2026-12-26T10:29:11+00:00",
+      "verified_fields_at": "2026-12-26T10:29:11+00:00",
       "due_time_conflict": null,
       "verify_method": "browser_capture",
       "evidence_captured_at": "2026-12-21T10:56:57+08:00",
       "evidence_expires": "2026-12-28T02:56:57+00:00",
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "ny-install-fleet-ev-charging-system-2141517",
@@ -174,13 +204,13 @@
       "solicitation_id": "2141517",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ny-install-fleet-ev-charging-system-2141517/",
-      "link_verified_at": "2026-12-25T10:25:20+00:00",
-      "verified_fields_at": "2026-12-25T10:25:20+00:00",
+      "link_verified_at": "2026-12-26T10:29:08+00:00",
+      "verified_fields_at": "2026-12-26T10:29:08+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "nc-19-rfq-2489299849-bjl-solar-powered-flood-warning-station-902230de1efaf111a2d0001dd803db57",
@@ -204,43 +234,13 @@
       "solicitation_id": "902230de-1efa-f111-a2d0-001dd803db57",
       "bid_number": "Doc2489299862",
       "url": "https://solarbiddesk.com/us/tenders/nc-19-rfq-2489299849-bjl-solar-powered-flood-warning-station-902230de1efaf111a2d0001dd803db57/",
-      "link_verified_at": "2026-12-25T10:24:12+00:00",
-      "verified_fields_at": "2026-12-25T10:24:12+00:00",
+      "link_verified_at": "2026-12-26T10:28:00+00:00",
+      "verified_fields_at": "2026-12-26T10:28:00+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-25"
-    },
-    {
-      "slug": "ca-bwp-ecocampus-building-solar-pv-design-build-148708",
-      "title": "BWP ECOCAMPUS BUILDING SOLAR PV DESIGN/BUILD",
-      "buyer": "City of Burbank",
-      "buyer_type": "muni",
-      "state": "CA",
-      "tech_tags": [
-        "solar"
-      ],
-      "due_date": "2027-01-11",
-      "due_time": "2:00 PM",
-      "due_note": null,
-      "due_at": "2027-01-11T14:00:00-08:00",
-      "due": "Jan 11, 2027, 2:00 PM PT",
-      "posted_at": "2026-11-25",
-      "status": "Bidding",
-      "score": 68,
-      "source": "planetbids",
-      "source_url": "https://vendors.planetbids.com/portal/14210/bo/bo-detail/148708",
-      "solicitation_id": "148708",
-      "bid_number": "RFP / BS 1554",
-      "url": "https://solarbiddesk.com/us/tenders/ca-bwp-ecocampus-building-solar-pv-design-build-148708/",
-      "link_verified_at": "2026-12-25T10:25:26+00:00",
-      "verified_fields_at": "2026-12-25T10:25:26+00:00",
-      "due_time_conflict": null,
-      "verify_method": "browser_capture",
-      "evidence_captured_at": "2026-12-25T18:18:00+08:00",
-      "evidence_expires": "2027-01-01T10:18:00+00:00",
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "ny-design-services-for-rehabilitation-of-electrical-distributio-2141067",
@@ -264,13 +264,13 @@
       "solicitation_id": "2141067",
       "bid_number": null,
       "url": "https://solarbiddesk.com/us/tenders/ny-design-services-for-rehabilitation-of-electrical-distributio-2141067/",
-      "link_verified_at": "2026-12-25T10:25:17+00:00",
-      "verified_fields_at": "2026-12-25T10:25:17+00:00",
+      "link_verified_at": "2026-12-26T10:29:05+00:00",
+      "verified_fields_at": "2026-12-26T10:29:05+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "",
@@ -294,13 +294,13 @@
       "solicitation_id": "BD-27-1693-192MP-192MP-135489",
       "bid_number": null,
       "url": "https://www.commbuys.com/bso/external/bidDetail.sda?docId=BD-27-1693-192MP-192MP-135489&external=true&parentUrl=close",
-      "link_verified_at": "2026-12-25T10:23:02+00:00",
-      "verified_fields_at": "2026-12-25T10:23:02+00:00",
+      "link_verified_at": "2026-12-26T10:27:01+00:00",
+      "verified_fields_at": "2026-12-26T10:27:01+00:00",
       "due_time_conflict": "official fields disagree on the time: 2:00 PM vs 12:00 PM",
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     },
     {
       "slug": "",
@@ -324,13 +324,13 @@
       "solicitation_id": "27-510CPOGS-CPOGS-B-55110",
       "bid_number": null,
       "url": "https://www.bidbuy.illinois.gov/bso/external/bidDetail.sda?docId=27-510CPOGS-CPOGS-B-55110&external=true&parentUrl=close",
-      "link_verified_at": "2026-12-25T10:22:57+00:00",
-      "verified_fields_at": "2026-12-25T10:22:57+00:00",
+      "link_verified_at": "2026-12-26T10:26:58+00:00",
+      "verified_fields_at": "2026-12-26T10:26:58+00:00",
       "due_time_conflict": null,
       "verify_method": "live_fetch",
       "evidence_captured_at": null,
       "evidence_expires": null,
-      "last_updated": "2026-12-25"
+      "last_updated": "2026-12-26"
     }
   ]
 }
